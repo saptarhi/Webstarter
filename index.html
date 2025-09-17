@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebStarter — Intro to Front-End</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">WebStarter</a>
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="#about" class="header__link">About</a>
+            </li>
+            <li class="header__item">
+              <a href="#program" class="header__link">Program</a>
+            </li>
+            <li class="header__item">
+              <a href="#speakers" class="header__link">Speakers</a>
+            </li>
+            <li class="header__item">
+              <a href="#learn" class="header__link">What you'll learn</a>
+            </li>
+            <button class="btn btn-primary" id="open-register">Register</button>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="vanta-hero">
+        <div class="hero-content">
+          <p class="hero_text">Free online event · For beginners</p>
+          <h1 class="hero__title">WebStarter: Intro to Front-End</h1>
+          <p class="hero__text">
+            A friendly introduction to HTML, CSS and JavaScript with a small
+            hands-on mini project.
+          </p>
+
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="open-register-2">
+              Register free
+            </button>
+            <a class="btn btn-primary btn__link" href="#learn">See program</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="container">
+          <h2>Event details</h2>
+          <ul class="details">
+            <li data-aos="fade-up" data-aos-duration="3000">
+              <strong>Date:</strong> October 18, 2025 (example — edit as needed)
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              <strong>Format:</strong> 2 hours, online (Zoom)
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              <strong>Topics:</strong> HTML basics, responsive CSS, JS
+              fundamentals, mini-project
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="program" class="section reveal">
+        <div class="container">
+          <h2>Program highlights</h2>
+          <ol class="program-list">
+            <li data-aos="fade-up" data-aos-duration="3000">
+              Welcome + intro to tools
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              HTML structure & semantic tags
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              CSS: layout, flexbox, responsive rules
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              JavaScript: DOM basics + small interactivity
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              Mini-project and Q&A
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="speakers" class="section reveal">
+        <div class="container cont_speakers">
+          <h2>Speakers</h2>
+          <div class="speakers-grid">
+            <div
+              class="speaker-card"
+              data-aos="flip-left"
+              data-aos-easing="ease-out-cubic"
+              data-aos-duration="2000"
+            >
+              <div class="avatar" aria-hidden="true">IS</div>
+              <div>
+                <p class="speaker-name">Iryna Inglik</p>
+                <p class="speaker-role">Front-end Instructor (example)</p>
+              </div>
+            </div>
+            <div
+              class="speaker-card"
+              data-aos="flip-left"
+              data-aos-easing="ease-out-cubic"
+              data-aos-duration="2000"
+            >
+              <div class="avatar" aria-hidden="true">IS</div>
+              <div>
+                <p class="speaker-name">Iryna Inglik</p>
+                <p class="speaker-role">Front-end Instructor (example)</p>
+              </div>
+            </div>
+            <div
+              class="speaker-card"
+              data-aos="flip-left"
+              data-aos-easing="ease-out-cubic"
+              data-aos-duration="2000"
+            >
+              <div class="avatar" aria-hidden="true">IS</div>
+              <div>
+                <p class="speaker-name">Iryna Inglik</p>
+                <p class="speaker-role">Front-end Instructor (example)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="learn" class="section reveal">
+        <div class="container">
+          <h2>What you'll learn</h2>
+          <ul class="learn-list">
+            <li data-aos="fade-up" data-aos-duration="3000">
+              How to structure an HTML page
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              Responsive layout with Flexbox and Grid
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              Basic interactive behaviour with JavaScript
+            </li>
+            <li data-aos="fade-up" data-aos-duration="3000">
+              How to publish a simple project on GitHub Pages
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© WebStarter — made for beginners • Designed with minimalism</p>
+      </div>
+    </footer>
+
+    <!-- Modal регистрации (client-side only) -->
+    <div
+      id="register-modal"
+      class="modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-panel" role="document">
+        <button
+          class="modal-close"
+          id="close-modal"
+          aria-label="Close registration"
+        >
+          ✕
+        </button>
+        <h3 id="modal-title">Register for WebStarter</h3>
+
+        <form id="register-form">
+          <label>
+            Your name
+            <input type="text" name="name" id="input-name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" id="input-email" required />
+          </label>
+          <div class="modal-actions">
+            <button type="submit" class="btn btn-primary">
+              Send registration
+            </button>
+            <button type="button" class="btn btn-ghost" id="cancel-modal">
+              Cancel
+            </button>
+          </div>
+        </form>
+
+        <div id="thanks" class="thanks" hidden>
+          <p>Thanks! Your registration is received (client-side demo).</p>
+          <button class="btn btn-ghost" id="thanks-close">Close</button>
+        </div>
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+    <script>
+      VANTA.WAVES({
+        el: "#vanta-hero",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.0,
+        minWidth: 200.0,
+        scale: 1.0,
+        scaleMobile: 1.0,
+        backgroundColor: 0xffffff,
+        color: 0x7c5cff,
+        shininess: 50.0,
+        waveHeight: 20.0,
+        waveSpeed: 1.2,
+        zoom: 0.85,
+      });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
