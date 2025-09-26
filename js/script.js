@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   const burger = document.getElementById('burger');
-const nav = document.querySelector('.main-nav');
+const nav = document.querySelector('.header__nav');
 
 burger.addEventListener('click', () => {
   const expanded = burger.getAttribute('aria-expanded') === 'true' || false;
